@@ -1,0 +1,7 @@
+Mi primera práctica con Git y GitHub.
+
+Nombre: Michell Acero
+Curso: Aplicaciones Open Source
+Fecha: 12 de diciembre de 2026
+
+Estoy aprendiendo a usar control de versiones.
